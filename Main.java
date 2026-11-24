@@ -17,6 +17,6 @@ public class Main
         {
             mult *= i;
         }
-        System.out.println("Multiplikation = " + mult);
+        System.out.println("Die Multiplikation ist " + mult);
     }
 }
