@@ -10,7 +10,7 @@ public class Main
         {
             summe += i;
         }
-        System.out.println("Summe = " + summe);
+        System.out.println("Die Summe ist " + summe);
         
         int mult = 1;
         for (int i = 1; i < 11 ; ++i)
