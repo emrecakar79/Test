@@ -11,5 +11,12 @@ public class Main
             summe += i;
         }
         System.out.println("Summe = " + summe);
+        
+        int mult = 1;
+        for (int i = 1; i < 11 ; ++i)
+        {
+            mult *= i;
+        }
+        System.out.println("Multiplikation = " + mult);
     }
 }
