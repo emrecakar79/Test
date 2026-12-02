@@ -20,7 +20,7 @@ public class Main
         }
         System.out.println("Die Multiplikation ist " + mult);
         
-        //Master Update 1
+        //Feature/Master Update 1
         //Master Update 2
     }
 }
