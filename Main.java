@@ -1,4 +1,4 @@
-
+import java.math.*;
 
 
 public class Main
@@ -13,10 +13,10 @@ public class Main
         }
         System.out.println("Die Summe ist " + summe);
         
-        int mult = 1;
+        BigInteger mult = new BigInteger("1");
         for (int i = 1; i < og ; ++i)
         {
-            mult *= i;
+            mult = mult.multiply(new BigInteger(String.valueOf(i)));
         }
         System.out.println("Die Multiplikation ist " + mult);
     }
